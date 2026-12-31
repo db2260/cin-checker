@@ -1,0 +1,16 @@
+{
+  "name": "cin-llpin-checker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Starter skeleton for an Indian CIN and LLPIN checker.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test",
+    "check:ogd": "node scripts/check-ogd.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

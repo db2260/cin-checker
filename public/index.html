@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A starter interface for structural and registry-based Indian CIN and LLPIN checking.">
+  <title>CIN Checker | Company & LLP Identifier</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="CIN Checker home">
+      <span class="brand-mark" aria-hidden="true">C</span>
+      <span><strong>CIN Checker</strong><small>Company &amp; LLP identifiers</small></span>
+    </a>
+    <span class="environment-label">Structural checker · OGD snapshot lookup</span>
+  </header>
+
+  <main class="page-shell">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">INDIA · COMPANY IDENTIFICATION</p>
+      <h1 id="page-title">Check business identifiers with clarity.</h1>
+      <p class="intro-copy">Paste multiple CINs and LLPINs, one per line, to validate their format and return decoded fields plus available registry details.</p>
+    </section>
+
+    <section class="workspace" aria-labelledby="input-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">BULK CHECK</p>
+          <h2 id="input-heading">Enter identifiers</h2>
+        </div>
+        <span class="limit-label">One per line · maximum: 100</span>
+      </div>
+
+      <label class="visually-hidden" for="identifiers">CIN and LLPIN identifiers, one per line</label>
+      <textarea id="identifiers" rows="7" spellcheck="false" placeholder="Paste one CIN or LLPIN per line…" aria-describedby="input-help"></textarea>
+      <div class="input-footer">
+        <p id="input-help">Blank lines are ignored. Up to 100 nonblank identifiers per request. Malformed entries are reported individually.</p>
+        <span id="line-count" aria-live="polite">0 lines</span>
+      </div>
+      <div class="actions">
+        <button class="button button-primary" id="validate-button" type="button">Validate identifiers</button>
+        <button class="button button-secondary" id="clear-button" type="button">Clear</button>
+      </div>
+      <p class="notice" role="note"><strong>Important:</strong> A valid format does not prove that MCA allotted the identifier. CIN details are decoded from the identifier; company names and registry fields are shown only when an exact match exists in the OGD dataset. The catalogue was updated on 13 October 2026, but the resource note still states record coverage through 3 November 2023; the result displays this distinction. LLPIN does not encode state or incorporation year, and its name/details require manual verification in the official MCA portal link shown in the result.</p>
+    </section>
+
+    <section class="results" aria-labelledby="results-heading">
+      <div class="section-heading results-heading">
+        <div>
+          <p class="eyebrow">OUTPUT</p>
+          <h2 id="results-heading">Results</h2>
+        </div>
+        <span class="status-pill" id="service-status">Checking service…</span>
+      </div>
+      <div class="empty-state" id="results-state" aria-live="polite">
+        <span class="empty-icon" aria-hidden="true">⌁</span>
+        <h3>Your results will appear here</h3>
+        <p>Enter one CIN or LLPIN per line. Each line returns a separate result, including exact format errors and any available registry details.</p>
+      </div>
+      <div id="results-list" class="results-list" aria-live="polite"></div>
+    </section>
+
+    <footer class="page-footer">
+      <span>Structural validation and registry verification will be reported separately.</span>
+      <span>Identifiers are processed in memory and are not saved by this application.</span>
+    </footer>
+  </main>
+</body>
+</html>
