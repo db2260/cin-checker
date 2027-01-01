@@ -1,0 +1,2532 @@
+{
+  "notice": "Diagnostic log generated locally. Conversation text, authentication tokens, query strings, and raw message content are intentionally omitted.",
+  "schema": 1,
+  "extension_version": "0.6.67",
+  "generated_at": "2027-01-01T13:17:40.030Z",
+  "page": {
+    "origin": "https://chatgpt.com",
+    "path": "/c/<id:36>"
+  },
+  "target": {
+    "type": "conversation",
+    "shareRoute": null,
+    "id_length": 36
+  },
+  "busy": true,
+  "capabilities": {
+    "bearer_token": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T13:16:38.862Z"
+    },
+    "workspace_discovery": {
+      "status": "available",
+      "detail": "2 workspace/account ID(s) detected",
+      "checked_at": "2027-01-01T13:16:38.863Z"
+    },
+    "conversation_list": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T13:14:31.678Z"
+    },
+    "archived_list": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T13:14:29.806Z"
+    },
+    "projects_list": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T13:14:30.329Z"
+    },
+    "shared_list": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T13:14:30.979Z"
+    },
+    "workspace_alias": {
+      "status": "detected",
+      "detail": "Account 2 is an alias of an already scanned workspace; skipped.",
+      "checked_at": "2027-01-01T13:14:31.679Z"
+    },
+    "file_asset_download": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T13:17:03.758Z"
+    },
+    "sandbox_download": {
+      "status": "unavailable",
+      "detail": "HTTP 404",
+      "checked_at": "2027-01-01T13:17:39.670Z"
+    }
+  },
+  "events": [
+    {
+      "at": "2027-01-01T13:13:59.752Z",
+      "event": "capability",
+      "details": {
+        "name": "bearer_token",
+        "status": "available",
+        "detail": ""
+      }
+    },
+    {
+      "at": "2027-01-01T13:13:59.753Z",
+      "event": "capability",
+      "details": {
+        "name": "workspace_discovery",
+        "status": "available",
+        "detail": "2 workspace/account ID(s) detected"
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:00.019Z",
+      "event": "capability",
+      "details": {
+        "name": "bearer_token",
+        "status": "available",
+        "detail": ""
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:00.020Z",
+      "event": "capability",
+      "details": {
+        "name": "workspace_discovery",
+        "status": "available",
+        "detail": "2 workspace/account ID(s) detected"
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:00.021Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "Connecting to the account… · 0 found · 0s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:00.022Z",
+      "event": "capability",
+      "details": {
+        "name": "workspace_discovery",
+        "status": "available",
+        "detail": "2 workspace/account ID(s) detected"
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:00.022Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 1/2: scanning active conversations · 0 found · 0s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:00.436Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 1/2: scanning active conversations · 27 found · 0s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:00.761Z",
+      "event": "capability",
+      "details": {
+        "name": "conversation_list",
+        "status": "available",
+        "detail": ""
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:00.762Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 1/2: scanning active conversations · 27 found · 0s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:00.762Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 1/2: scanning archived conversations · 27 found · 0s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:01.331Z",
+      "event": "capability",
+      "details": {
+        "name": "archived_list",
+        "status": "available",
+        "detail": ""
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:01.331Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 1/2: scanning archived conversations · 27 found · 1s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:01.332Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 1/2: finding projects · 27 found · 1s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:02.294Z",
+      "event": "capability",
+      "details": {
+        "name": "projects_list",
+        "status": "available",
+        "detail": ""
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:02.295Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 1/2: scanning shared conversations · 27 found · 2s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:02.711Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 1/2: scanning shared conversations · 31 found · 2s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:03.027Z",
+      "event": "capability",
+      "details": {
+        "name": "shared_list",
+        "status": "available",
+        "detail": ""
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:03.027Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 1/2: scanning shared conversations · 31 found · 3s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:03.027Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 2/2: scanning active conversations · 31 found · 3s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:03.412Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 2/2: scanning active conversations · 58 found · 3s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:03.596Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "Cancellation requested; finishing the current request safely…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:03.725Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "conversation list cancelled. You can start a new action.",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:27.881Z",
+      "event": "capability",
+      "details": {
+        "name": "bearer_token",
+        "status": "available",
+        "detail": ""
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:27.882Z",
+      "event": "capability",
+      "details": {
+        "name": "workspace_discovery",
+        "status": "available",
+        "detail": "2 workspace/account ID(s) detected"
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:28.387Z",
+      "event": "capability",
+      "details": {
+        "name": "bearer_token",
+        "status": "available",
+        "detail": ""
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:28.388Z",
+      "event": "capability",
+      "details": {
+        "name": "workspace_discovery",
+        "status": "available",
+        "detail": "2 workspace/account ID(s) detected"
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:28.388Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "Connecting to the account… · 0 found · 0s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:28.389Z",
+      "event": "capability",
+      "details": {
+        "name": "workspace_discovery",
+        "status": "available",
+        "detail": "2 workspace/account ID(s) detected"
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:28.389Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 1/2: scanning active conversations · 0 found · 0s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:28.794Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 1/2: scanning active conversations · 27 found · 0s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:29.118Z",
+      "event": "capability",
+      "details": {
+        "name": "conversation_list",
+        "status": "available",
+        "detail": ""
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:29.119Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 1/2: scanning active conversations · 27 found · 0s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:29.119Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 1/2: scanning archived conversations · 27 found · 0s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:29.806Z",
+      "event": "capability",
+      "details": {
+        "name": "archived_list",
+        "status": "available",
+        "detail": ""
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:29.806Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 1/2: scanning archived conversations · 27 found · 1s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:29.807Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 1/2: finding projects · 27 found · 1s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:30.329Z",
+      "event": "capability",
+      "details": {
+        "name": "projects_list",
+        "status": "available",
+        "detail": ""
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:30.329Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 1/2: scanning shared conversations · 27 found · 1s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:30.666Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 1/2: scanning shared conversations · 31 found · 2s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:30.979Z",
+      "event": "capability",
+      "details": {
+        "name": "shared_list",
+        "status": "available",
+        "detail": ""
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:30.979Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 1/2: scanning shared conversations · 31 found · 2s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:30.980Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 2/2: scanning active conversations · 31 found · 2s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:31.362Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "workspace 2/2: scanning active conversations · 58 found · 2s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:31.678Z",
+      "event": "capability",
+      "details": {
+        "name": "conversation_list",
+        "status": "available",
+        "detail": ""
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:31.679Z",
+      "event": "capability",
+      "details": {
+        "name": "workspace_alias",
+        "status": "detected",
+        "detail": "Account 2 is an alias of an already scanned workspace; skipped."
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:31.679Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "Removing duplicates and preparing the export · 58 found · 3s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:31.680Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "27 unique conversations found · 3s elapsed",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:14:31.685Z",
+      "event": "progress",
+      "details": {
+        "percent": 100,
+        "label": "27 conversations ready to manage.",
+        "done": 27,
+        "total": 27
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:38.862Z",
+      "event": "capability",
+      "details": {
+        "name": "bearer_token",
+        "status": "available",
+        "detail": ""
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:38.863Z",
+      "event": "capability",
+      "details": {
+        "name": "workspace_discovery",
+        "status": "available",
+        "detail": "2 workspace/account ID(s) detected"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:45.713Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "Searching account history…",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:45.713Z",
+      "event": "progress",
+      "details": {
+        "percent": 7,
+        "label": "Found 3 conversations.",
+        "done": null,
+        "total": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:45.714Z",
+      "event": "progress",
+      "details": {
+        "percent": 0,
+        "label": "Conversation 1/3: Starting…",
+        "done": 0,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:46.751Z",
+      "event": "progress",
+      "details": {
+        "percent": 1,
+        "label": "Conversation 1/3: Reading conversation…",
+        "done": 0,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:46.751Z",
+      "event": "progress",
+      "details": {
+        "percent": 3,
+        "label": "Conversation 1/3: Preparing messages…",
+        "done": 0,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:46.823Z",
+      "event": "attachments.detected",
+      "details": {
+        "images": {
+          "items": 0,
+          "candidates": 0,
+          "source_counts": {}
+        },
+        "files": {
+          "items": 1,
+          "candidates": 1,
+          "source_counts": {
+            "asset": 1
+          }
+        },
+        "render": {
+          "image_parts_seen": 0,
+          "image_parts_without_asset_id": 0,
+          "file_parts_seen": 0,
+          "file_parts_without_candidates": 0,
+          "metadata_attachments_seen": "<omitted>",
+          "metadata_attachments_without_candidates": "<omitted>"
+        }
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:46.823Z",
+      "event": "progress",
+      "details": {
+        "percent": 6,
+        "label": "Conversation 1/3: No conversation images to download.",
+        "done": 0,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:46.824Z",
+      "event": "progress",
+      "details": {
+        "percent": 17,
+        "label": "Conversation 1/3: Processing files (0/1)…",
+        "done": 0,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:46.825Z",
+      "event": "file.download.candidate.start",
+      "details": {
+        "index": 1,
+        "candidate_index": 1,
+        "candidate_count": 1,
+        "file_extension": "zip",
+        "expected_size_present": false,
+        "file_context_present": "<omitted>",
+        "source_kind": "asset"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:47.983Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/files/download/<id>"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:47.984Z",
+      "event": "capability",
+      "details": {
+        "name": "file_asset_download",
+        "status": "unavailable",
+        "detail": "HTTP 404 sur /backend-api/files/download/<id>"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:47.984Z",
+      "event": "asset.resolve.attempt",
+      "details": {
+        "number": 1,
+        "endpoint": "files/download?inline=false",
+        "http_status": 404,
+        "result": "request_failed",
+        "error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:49.240Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/files/download/<id>"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:49.240Z",
+      "event": "capability",
+      "details": {
+        "name": "file_asset_download",
+        "status": "unavailable",
+        "detail": "HTTP 404 sur /backend-api/files/download/<id>"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:49.241Z",
+      "event": "asset.resolve.attempt",
+      "details": {
+        "number": 2,
+        "endpoint": "files/download",
+        "http_status": 404,
+        "result": "request_failed",
+        "error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:49.978Z",
+      "event": "capability",
+      "details": {
+        "name": "file_asset_download",
+        "status": "available",
+        "detail": ""
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:49.979Z",
+      "event": "asset.resolve.attempt",
+      "details": {
+        "number": 3,
+        "endpoint": "files/id/download",
+        "http_status": 200,
+        "result": "download_url_found",
+        "host": "chatgpt.com"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:50.431Z",
+      "event": "file.download.candidate.fetched",
+      "details": {
+        "index": 1,
+        "candidate_index": 1,
+        "file_extension": "zip",
+        "source_kind": "asset",
+        "http_status": 200,
+        "mime_type": "application/zip",
+        "bytes_received": 27551,
+        "signature_valid": true,
+        "size_match": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:50.431Z",
+      "event": "progress",
+      "details": {
+        "percent": 23,
+        "label": "Conversation 1/3: Processing files (1/1)…",
+        "done": 0,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:50.432Z",
+      "event": "progress",
+      "details": {
+        "percent": 24,
+        "label": "Conversation 1/3: Rendering conversation…",
+        "done": 0,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:50.439Z",
+      "event": "progress",
+      "details": {
+        "percent": 26,
+        "label": "Conversation 1/3: Localizing embedded images…",
+        "done": 0,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:50.443Z",
+      "event": "progress",
+      "details": {
+        "percent": 30,
+        "label": "Conversation 1/3: Finalizing documents…",
+        "done": 0,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:50.443Z",
+      "event": "progress",
+      "details": {
+        "percent": 31,
+        "label": "Conversation 1/3: Conversation prepared.",
+        "done": 0,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:50.445Z",
+      "event": "progress",
+      "details": {
+        "percent": 33,
+        "label": "Conversation 1/3: Done.",
+        "done": 0,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:50.746Z",
+      "event": "progress",
+      "details": {
+        "percent": 33,
+        "label": "Conversation 2/3: Starting…",
+        "done": 1,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:53.235Z",
+      "event": "progress",
+      "details": {
+        "percent": 34,
+        "label": "Conversation 2/3: Reading conversation…",
+        "done": 1,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:53.235Z",
+      "event": "progress",
+      "details": {
+        "percent": 37,
+        "label": "Conversation 2/3: Preparing messages…",
+        "done": 1,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:53.336Z",
+      "event": "attachments.detected",
+      "details": {
+        "images": {
+          "items": 2,
+          "candidates": 2,
+          "source_counts": {
+            "asset": 2
+          }
+        },
+        "files": {
+          "items": 4,
+          "candidates": 4,
+          "source_counts": {
+            "asset": 1,
+            "sandbox": 3
+          }
+        },
+        "render": {
+          "image_parts_seen": 1,
+          "image_parts_without_asset_id": 0,
+          "file_parts_seen": 0,
+          "file_parts_without_candidates": 0,
+          "metadata_attachments_seen": "<omitted>",
+          "metadata_attachments_without_candidates": "<omitted>"
+        }
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:53.336Z",
+      "event": "progress",
+      "details": {
+        "percent": 39,
+        "label": "Conversation 2/3: Processing images (0/2)…",
+        "done": 1,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:53.337Z",
+      "event": "image.download.candidate.start",
+      "details": {
+        "index": 1,
+        "candidate_index": 1,
+        "candidate_count": 1,
+        "source_kind": "asset"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:54.529Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/files/download/<id>%3Fshared_conversation_id%3D<uuid>"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:54.529Z",
+      "event": "asset.resolve.attempt",
+      "details": {
+        "number": 1,
+        "endpoint": "files/download?inline=false",
+        "http_status": 404,
+        "result": "request_failed",
+        "error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:55.845Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/files/download/<id>%3Fshared_conversation_id%3D<uuid>"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:55.845Z",
+      "event": "asset.resolve.attempt",
+      "details": {
+        "number": 2,
+        "endpoint": "files/download",
+        "http_status": 404,
+        "result": "request_failed",
+        "error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:56.672Z",
+      "event": "capability",
+      "details": {
+        "name": "file_asset_download",
+        "status": "available",
+        "detail": ""
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:56.672Z",
+      "event": "asset.resolve.attempt",
+      "details": {
+        "number": 3,
+        "endpoint": "files/id/download",
+        "http_status": 200,
+        "result": "download_url_missing",
+        "error_code": "asset_missing_download_url"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:56.672Z",
+      "event": "asset.resolve.failed",
+      "details": {
+        "attempts": 3,
+        "last_http_status": null,
+        "last_error_code": "asset_missing_download_url"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:56.672Z",
+      "event": "image.download.candidate.failed",
+      "details": {
+        "index": 1,
+        "candidate_index": 1,
+        "source_kind": "asset",
+        "stage": "fetch",
+        "http_status": null,
+        "mime_type": null,
+        "bytes_received": 0,
+        "error_code": "asset_missing_download_url"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:56.672Z",
+      "event": "image.download.exhausted",
+      "details": {
+        "index": 1,
+        "candidate_count": 1
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:56.672Z",
+      "event": "progress",
+      "details": {
+        "percent": 44,
+        "label": "Conversation 2/3: Processing images (1/2)…",
+        "done": 1,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:56.673Z",
+      "event": "image.download.candidate.start",
+      "details": {
+        "index": 2,
+        "candidate_index": 1,
+        "candidate_count": 1,
+        "source_kind": "asset"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:57.768Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/files/download/<id>"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:57.768Z",
+      "event": "asset.resolve.attempt",
+      "details": {
+        "number": 1,
+        "endpoint": "files/download?inline=false",
+        "http_status": 404,
+        "result": "request_failed",
+        "error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:59.166Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/files/download/<id>"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:59.166Z",
+      "event": "asset.resolve.attempt",
+      "details": {
+        "number": 2,
+        "endpoint": "files/download",
+        "http_status": 404,
+        "result": "request_failed",
+        "error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:59.903Z",
+      "event": "capability",
+      "details": {
+        "name": "file_asset_download",
+        "status": "available",
+        "detail": ""
+      }
+    },
+    {
+      "at": "2027-01-01T13:16:59.903Z",
+      "event": "asset.resolve.attempt",
+      "details": {
+        "number": 3,
+        "endpoint": "files/id/download",
+        "http_status": 200,
+        "result": "download_url_found",
+        "host": "chatgpt.com"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:00.355Z",
+      "event": "image.download.candidate.complete",
+      "details": {
+        "index": 2,
+        "candidate_index": 1,
+        "source_kind": "asset",
+        "http_status": 200,
+        "mime_type": "image/webp",
+        "bytes_received": 57358,
+        "signature_valid": true
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:00.355Z",
+      "event": "progress",
+      "details": {
+        "percent": 49,
+        "label": "Conversation 2/3: Processing images (2/2)…",
+        "done": 1,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:00.355Z",
+      "event": "progress",
+      "details": {
+        "percent": 50,
+        "label": "Conversation 2/3: Processing files (0/4)…",
+        "done": 1,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:00.355Z",
+      "event": "file.download.candidate.start",
+      "details": {
+        "index": 1,
+        "candidate_index": 1,
+        "candidate_count": 1,
+        "file_extension": "zip",
+        "expected_size_present": false,
+        "file_context_present": "<omitted>",
+        "source_kind": "asset"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:01.658Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/files/download/<id>"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:01.658Z",
+      "event": "asset.resolve.attempt",
+      "details": {
+        "number": 1,
+        "endpoint": "files/download?inline=false",
+        "http_status": 404,
+        "result": "request_failed",
+        "error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:03.097Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/files/download/<id>"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:03.097Z",
+      "event": "asset.resolve.attempt",
+      "details": {
+        "number": 2,
+        "endpoint": "files/download",
+        "http_status": 404,
+        "result": "request_failed",
+        "error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:03.758Z",
+      "event": "capability",
+      "details": {
+        "name": "file_asset_download",
+        "status": "available",
+        "detail": ""
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:03.758Z",
+      "event": "asset.resolve.attempt",
+      "details": {
+        "number": 3,
+        "endpoint": "files/id/download",
+        "http_status": 200,
+        "result": "download_url_found",
+        "host": "chatgpt.com"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:04.230Z",
+      "event": "file.download.candidate.fetched",
+      "details": {
+        "index": 1,
+        "candidate_index": 1,
+        "file_extension": "zip",
+        "source_kind": "asset",
+        "http_status": 200,
+        "mime_type": "application/zip",
+        "bytes_received": 23996,
+        "signature_valid": true,
+        "size_match": null
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:04.231Z",
+      "event": "progress",
+      "details": {
+        "percent": 52,
+        "label": "Conversation 2/3: Processing files (1/4)…",
+        "done": 1,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:04.231Z",
+      "event": "file.download.candidate.start",
+      "details": {
+        "index": 2,
+        "candidate_index": 1,
+        "candidate_count": 1,
+        "file_extension": null,
+        "expected_size_present": false,
+        "file_context_present": "<omitted>",
+        "source_kind": "sandbox"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:04.857Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:04.857Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 1,
+        "endpoint": "download_from_sandbox/v2",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:06.311Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:06.311Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 2,
+        "endpoint": "interpreter/download",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:06.812Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:06.812Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 3,
+        "endpoint": "download_from_sandbox",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:06.812Z",
+      "event": "sandbox.download.failed",
+      "details": {
+        "attempts": 3,
+        "file_context_present": "<omitted>",
+        "last_http_status": 404,
+        "last_error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:06.812Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "unavailable",
+        "detail": "HTTP 404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:06.812Z",
+      "event": "file.download.candidate.failed",
+      "details": {
+        "index": 2,
+        "candidate_index": 1,
+        "file_extension": null,
+        "source_kind": "sandbox",
+        "stage": "fetch",
+        "http_status": 404,
+        "mime_type": null,
+        "bytes_received": 0,
+        "error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:06.813Z",
+      "event": "file.download.exhausted",
+      "details": {
+        "index": 2,
+        "candidate_count": 1,
+        "file_extension": null,
+        "file_context_present": "<omitted>",
+        "sandbox_path_present": true
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:06.813Z",
+      "event": "progress",
+      "details": {
+        "percent": 53,
+        "label": "Conversation 2/3: Processing files (2/4)…",
+        "done": 1,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:06.813Z",
+      "event": "file.download.candidate.start",
+      "details": {
+        "index": 3,
+        "candidate_index": 1,
+        "candidate_count": 1,
+        "file_extension": null,
+        "expected_size_present": false,
+        "file_context_present": "<omitted>",
+        "source_kind": "sandbox"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:07.328Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:07.328Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 1,
+        "endpoint": "download_from_sandbox/v2",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:08.791Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:08.791Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 2,
+        "endpoint": "interpreter/download",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:09.302Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:09.302Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 3,
+        "endpoint": "download_from_sandbox",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:09.302Z",
+      "event": "sandbox.download.failed",
+      "details": {
+        "attempts": 3,
+        "file_context_present": "<omitted>",
+        "last_http_status": 404,
+        "last_error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:09.302Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "unavailable",
+        "detail": "HTTP 404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:09.302Z",
+      "event": "file.download.candidate.failed",
+      "details": {
+        "index": 3,
+        "candidate_index": 1,
+        "file_extension": null,
+        "source_kind": "sandbox",
+        "stage": "fetch",
+        "http_status": 404,
+        "mime_type": null,
+        "bytes_received": 0,
+        "error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:09.302Z",
+      "event": "file.download.exhausted",
+      "details": {
+        "index": 3,
+        "candidate_count": 1,
+        "file_extension": null,
+        "file_context_present": "<omitted>",
+        "sandbox_path_present": true
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:09.302Z",
+      "event": "progress",
+      "details": {
+        "percent": 55,
+        "label": "Conversation 2/3: Processing files (3/4)…",
+        "done": 1,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:09.302Z",
+      "event": "file.download.candidate.start",
+      "details": {
+        "index": 4,
+        "candidate_index": 1,
+        "candidate_count": 1,
+        "file_extension": null,
+        "expected_size_present": false,
+        "file_context_present": "<omitted>",
+        "source_kind": "sandbox"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:09.780Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:09.780Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 1,
+        "endpoint": "download_from_sandbox/v2",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:10.875Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:10.875Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 2,
+        "endpoint": "interpreter/download",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:11.426Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:11.426Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 3,
+        "endpoint": "download_from_sandbox",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:11.426Z",
+      "event": "sandbox.download.failed",
+      "details": {
+        "attempts": 3,
+        "file_context_present": "<omitted>",
+        "last_http_status": 404,
+        "last_error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:11.426Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "unavailable",
+        "detail": "HTTP 404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:11.426Z",
+      "event": "file.download.candidate.failed",
+      "details": {
+        "index": 4,
+        "candidate_index": 1,
+        "file_extension": null,
+        "source_kind": "sandbox",
+        "stage": "fetch",
+        "http_status": 404,
+        "mime_type": null,
+        "bytes_received": 0,
+        "error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:11.426Z",
+      "event": "file.download.exhausted",
+      "details": {
+        "index": 4,
+        "candidate_count": 1,
+        "file_extension": null,
+        "file_context_present": "<omitted>",
+        "sandbox_path_present": true
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:11.426Z",
+      "event": "progress",
+      "details": {
+        "percent": 57,
+        "label": "Conversation 2/3: Processing files (4/4)…",
+        "done": 1,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:11.427Z",
+      "event": "progress",
+      "details": {
+        "percent": 57,
+        "label": "Conversation 2/3: Rendering conversation…",
+        "done": 1,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:11.440Z",
+      "event": "progress",
+      "details": {
+        "percent": 59,
+        "label": "Conversation 2/3: Localizing embedded images…",
+        "done": 1,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:11.447Z",
+      "event": "progress",
+      "details": {
+        "percent": 63,
+        "label": "Conversation 2/3: Finalizing documents…",
+        "done": 1,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:11.447Z",
+      "event": "progress",
+      "details": {
+        "percent": 65,
+        "label": "Conversation 2/3: Conversation prepared.",
+        "done": 1,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:11.449Z",
+      "event": "progress",
+      "details": {
+        "percent": 67,
+        "label": "Conversation 2/3: Done.",
+        "done": 1,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:11.764Z",
+      "event": "progress",
+      "details": {
+        "percent": 67,
+        "label": "Conversation 3/3: Starting…",
+        "done": 2,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:18.766Z",
+      "event": "progress",
+      "details": {
+        "percent": 68,
+        "label": "Conversation 3/3: Reading conversation…",
+        "done": 2,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:18.767Z",
+      "event": "progress",
+      "details": {
+        "percent": 70,
+        "label": "Conversation 3/3: Preparing messages…",
+        "done": 2,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:19.210Z",
+      "event": "attachments.detected",
+      "details": {
+        "images": {
+          "items": 0,
+          "candidates": 0,
+          "source_counts": {}
+        },
+        "files": {
+          "items": 6,
+          "candidates": 6,
+          "source_counts": {
+            "sandbox": 6
+          }
+        },
+        "render": {
+          "image_parts_seen": 0,
+          "image_parts_without_asset_id": 0,
+          "file_parts_seen": 0,
+          "file_parts_without_candidates": 0,
+          "metadata_attachments_seen": "<omitted>",
+          "metadata_attachments_without_candidates": "<omitted>"
+        }
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:19.211Z",
+      "event": "progress",
+      "details": {
+        "percent": 73,
+        "label": "Conversation 3/3: No conversation images to download.",
+        "done": 2,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:19.211Z",
+      "event": "progress",
+      "details": {
+        "percent": 83,
+        "label": "Conversation 3/3: Processing files (0/6)…",
+        "done": 2,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:19.211Z",
+      "event": "file.download.candidate.start",
+      "details": {
+        "index": 1,
+        "candidate_index": 1,
+        "candidate_count": 1,
+        "file_extension": null,
+        "expected_size_present": false,
+        "file_context_present": "<omitted>",
+        "source_kind": "sandbox"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:19.808Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:19.808Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 1,
+        "endpoint": "download_from_sandbox/v2",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:21.351Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:21.351Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 2,
+        "endpoint": "interpreter/download",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:21.943Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:21.943Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 3,
+        "endpoint": "download_from_sandbox",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:21.943Z",
+      "event": "sandbox.download.failed",
+      "details": {
+        "attempts": 3,
+        "file_context_present": "<omitted>",
+        "last_http_status": 404,
+        "last_error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:21.943Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "unavailable",
+        "detail": "HTTP 404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:21.943Z",
+      "event": "file.download.candidate.failed",
+      "details": {
+        "index": 1,
+        "candidate_index": 1,
+        "file_extension": null,
+        "source_kind": "sandbox",
+        "stage": "fetch",
+        "http_status": 404,
+        "mime_type": null,
+        "bytes_received": 0,
+        "error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:21.943Z",
+      "event": "file.download.exhausted",
+      "details": {
+        "index": 1,
+        "candidate_count": 1,
+        "file_extension": null,
+        "file_context_present": "<omitted>",
+        "sandbox_path_present": true
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:21.943Z",
+      "event": "progress",
+      "details": {
+        "percent": 84,
+        "label": "Conversation 3/3: Processing files (1/6)…",
+        "done": 2,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:21.943Z",
+      "event": "file.download.candidate.start",
+      "details": {
+        "index": 2,
+        "candidate_index": 1,
+        "candidate_count": 1,
+        "file_extension": null,
+        "expected_size_present": false,
+        "file_context_present": "<omitted>",
+        "source_kind": "sandbox"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:22.569Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:22.569Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 1,
+        "endpoint": "download_from_sandbox/v2",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:23.853Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:23.853Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 2,
+        "endpoint": "interpreter/download",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:24.389Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:24.389Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 3,
+        "endpoint": "download_from_sandbox",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:24.389Z",
+      "event": "sandbox.download.failed",
+      "details": {
+        "attempts": 3,
+        "file_context_present": "<omitted>",
+        "last_http_status": 404,
+        "last_error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:24.389Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "unavailable",
+        "detail": "HTTP 404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:24.389Z",
+      "event": "file.download.candidate.failed",
+      "details": {
+        "index": 2,
+        "candidate_index": 1,
+        "file_extension": null,
+        "source_kind": "sandbox",
+        "stage": "fetch",
+        "http_status": 404,
+        "mime_type": null,
+        "bytes_received": 0,
+        "error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:24.389Z",
+      "event": "file.download.exhausted",
+      "details": {
+        "index": 2,
+        "candidate_count": 1,
+        "file_extension": null,
+        "file_context_present": "<omitted>",
+        "sandbox_path_present": true
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:24.389Z",
+      "event": "progress",
+      "details": {
+        "percent": 86,
+        "label": "Conversation 3/3: Processing files (2/6)…",
+        "done": 2,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:24.389Z",
+      "event": "file.download.candidate.start",
+      "details": {
+        "index": 3,
+        "candidate_index": 1,
+        "candidate_count": 1,
+        "file_extension": null,
+        "expected_size_present": false,
+        "file_context_present": "<omitted>",
+        "source_kind": "sandbox"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:24.892Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:24.893Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 1,
+        "endpoint": "download_from_sandbox/v2",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:26.137Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:26.137Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 2,
+        "endpoint": "interpreter/download",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:26.595Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:26.595Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 3,
+        "endpoint": "download_from_sandbox",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:26.595Z",
+      "event": "sandbox.download.failed",
+      "details": {
+        "attempts": 3,
+        "file_context_present": "<omitted>",
+        "last_http_status": 404,
+        "last_error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:26.595Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "unavailable",
+        "detail": "HTTP 404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:26.595Z",
+      "event": "file.download.candidate.failed",
+      "details": {
+        "index": 3,
+        "candidate_index": 1,
+        "file_extension": null,
+        "source_kind": "sandbox",
+        "stage": "fetch",
+        "http_status": 404,
+        "mime_type": null,
+        "bytes_received": 0,
+        "error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:26.595Z",
+      "event": "file.download.exhausted",
+      "details": {
+        "index": 3,
+        "candidate_count": 1,
+        "file_extension": null,
+        "file_context_present": "<omitted>",
+        "sandbox_path_present": true
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:26.595Z",
+      "event": "progress",
+      "details": {
+        "percent": 87,
+        "label": "Conversation 3/3: Processing files (3/6)…",
+        "done": 2,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:26.596Z",
+      "event": "file.download.candidate.start",
+      "details": {
+        "index": 4,
+        "candidate_index": 1,
+        "candidate_count": 1,
+        "file_extension": null,
+        "expected_size_present": false,
+        "file_context_present": "<omitted>",
+        "source_kind": "sandbox"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:27.224Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:27.224Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 1,
+        "endpoint": "download_from_sandbox/v2",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:28.419Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:28.419Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 2,
+        "endpoint": "interpreter/download",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:29.041Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:29.041Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 3,
+        "endpoint": "download_from_sandbox",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:29.041Z",
+      "event": "sandbox.download.failed",
+      "details": {
+        "attempts": 3,
+        "file_context_present": "<omitted>",
+        "last_http_status": 404,
+        "last_error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:29.041Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "unavailable",
+        "detail": "HTTP 404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:29.041Z",
+      "event": "file.download.candidate.failed",
+      "details": {
+        "index": 4,
+        "candidate_index": 1,
+        "file_extension": null,
+        "source_kind": "sandbox",
+        "stage": "fetch",
+        "http_status": 404,
+        "mime_type": null,
+        "bytes_received": 0,
+        "error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:29.041Z",
+      "event": "file.download.exhausted",
+      "details": {
+        "index": 4,
+        "candidate_count": 1,
+        "file_extension": null,
+        "file_context_present": "<omitted>",
+        "sandbox_path_present": true
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:29.041Z",
+      "event": "progress",
+      "details": {
+        "percent": 88,
+        "label": "Conversation 3/3: Processing files (4/6)…",
+        "done": 2,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:29.041Z",
+      "event": "file.download.candidate.start",
+      "details": {
+        "index": 5,
+        "candidate_index": 1,
+        "candidate_count": 1,
+        "file_extension": null,
+        "expected_size_present": false,
+        "file_context_present": "<omitted>",
+        "source_kind": "sandbox"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:29.669Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:29.669Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 1,
+        "endpoint": "download_from_sandbox/v2",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:31.210Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:31.210Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 2,
+        "endpoint": "interpreter/download",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:37.294Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:37.294Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 3,
+        "endpoint": "download_from_sandbox",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:37.294Z",
+      "event": "sandbox.download.failed",
+      "details": {
+        "attempts": 3,
+        "file_context_present": "<omitted>",
+        "last_http_status": 404,
+        "last_error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:37.294Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "unavailable",
+        "detail": "HTTP 404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:37.294Z",
+      "event": "file.download.candidate.failed",
+      "details": {
+        "index": 5,
+        "candidate_index": 1,
+        "file_extension": null,
+        "source_kind": "sandbox",
+        "stage": "fetch",
+        "http_status": 404,
+        "mime_type": null,
+        "bytes_received": 0,
+        "error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:37.294Z",
+      "event": "file.download.exhausted",
+      "details": {
+        "index": 5,
+        "candidate_count": 1,
+        "file_extension": null,
+        "file_context_present": "<omitted>",
+        "sandbox_path_present": true
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:37.294Z",
+      "event": "progress",
+      "details": {
+        "percent": 89,
+        "label": "Conversation 3/3: Processing files (5/6)…",
+        "done": 2,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:37.295Z",
+      "event": "file.download.candidate.start",
+      "details": {
+        "index": 6,
+        "candidate_index": 1,
+        "candidate_count": 1,
+        "file_extension": null,
+        "expected_size_present": false,
+        "file_context_present": "<omitted>",
+        "source_kind": "sandbox"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:37.829Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox/v2"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:37.829Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 1,
+        "endpoint": "download_from_sandbox/v2",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:39.056Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/interpreter/download"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:39.056Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 2,
+        "endpoint": "interpreter/download",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:39.670Z",
+      "event": "api.error",
+      "details": {
+        "status": 404,
+        "url": "/backend-api/conversation/<id>/download_from_sandbox"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:39.670Z",
+      "event": "sandbox.download.attempt",
+      "details": {
+        "number": 3,
+        "endpoint": "download_from_sandbox",
+        "file_context_present": "<omitted>",
+        "http_status": 404,
+        "error_code": "http_404",
+        "result": "failed"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:39.670Z",
+      "event": "sandbox.download.failed",
+      "details": {
+        "attempts": 3,
+        "file_context_present": "<omitted>",
+        "last_http_status": 404,
+        "last_error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:39.670Z",
+      "event": "capability",
+      "details": {
+        "name": "sandbox_download",
+        "status": "unavailable",
+        "detail": "HTTP 404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:39.670Z",
+      "event": "file.download.candidate.failed",
+      "details": {
+        "index": 6,
+        "candidate_index": 1,
+        "file_extension": null,
+        "source_kind": "sandbox",
+        "stage": "fetch",
+        "http_status": 404,
+        "mime_type": null,
+        "bytes_received": 0,
+        "error_code": "http_404"
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:39.670Z",
+      "event": "file.download.exhausted",
+      "details": {
+        "index": 6,
+        "candidate_count": 1,
+        "file_extension": null,
+        "file_context_present": "<omitted>",
+        "sandbox_path_present": true
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:39.670Z",
+      "event": "progress",
+      "details": {
+        "percent": 90,
+        "label": "Conversation 3/3: Processing files (6/6)…",
+        "done": 2,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:39.671Z",
+      "event": "progress",
+      "details": {
+        "percent": 91,
+        "label": "Conversation 3/3: Rendering conversation…",
+        "done": 2,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:39.712Z",
+      "event": "progress",
+      "details": {
+        "percent": 93,
+        "label": "Conversation 3/3: Localizing embedded images…",
+        "done": 2,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:39.725Z",
+      "event": "progress",
+      "details": {
+        "percent": 96,
+        "label": "Conversation 3/3: Finalizing documents…",
+        "done": 2,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:39.725Z",
+      "event": "progress",
+      "details": {
+        "percent": 98,
+        "label": "Conversation 3/3: Conversation prepared.",
+        "done": 2,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:39.729Z",
+      "event": "progress",
+      "details": {
+        "percent": 100,
+        "label": "Conversation 3/3: Done.",
+        "done": 2,
+        "total": 3
+      }
+    },
+    {
+      "at": "2027-01-01T13:17:40.029Z",
+      "event": "progress",
+      "details": {
+        "percent": 100,
+        "label": "Finalizing archive…",
+        "done": 3,
+        "total": 3
+      }
+    }
+  ],
+  "result": {
+    "conversation_failures": 0,
+    "image_failures": 1,
+    "file_failures": 9,
+    "part": 1
+  }
+}

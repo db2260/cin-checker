@@ -1,0 +1,47 @@
+{
+  "bearer_token": {
+    "status": "available",
+    "detail": "",
+    "checked_at": "2027-01-01T13:16:38.862Z"
+  },
+  "workspace_discovery": {
+    "status": "available",
+    "detail": "2 workspace/account ID(s) detected",
+    "checked_at": "2027-01-01T13:16:38.863Z"
+  },
+  "conversation_list": {
+    "status": "available",
+    "detail": "",
+    "checked_at": "2027-01-01T13:14:31.678Z"
+  },
+  "archived_list": {
+    "status": "available",
+    "detail": "",
+    "checked_at": "2027-01-01T13:14:29.806Z"
+  },
+  "projects_list": {
+    "status": "available",
+    "detail": "",
+    "checked_at": "2027-01-01T13:14:30.329Z"
+  },
+  "shared_list": {
+    "status": "available",
+    "detail": "",
+    "checked_at": "2027-01-01T13:14:30.979Z"
+  },
+  "workspace_alias": {
+    "status": "detected",
+    "detail": "Account 2 is an alias of an already scanned workspace; skipped.",
+    "checked_at": "2027-01-01T13:14:31.679Z"
+  },
+  "file_asset_download": {
+    "status": "available",
+    "detail": "",
+    "checked_at": "2027-01-01T13:17:03.758Z"
+  },
+  "sandbox_download": {
+    "status": "unavailable",
+    "detail": "HTTP 404",
+    "checked_at": "2027-01-01T13:17:39.670Z"
+  }
+}

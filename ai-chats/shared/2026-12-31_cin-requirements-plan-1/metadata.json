@@ -1,0 +1,71 @@
+{
+  "schema_version": 2,
+  "conversation_id": "6b37a40f-3d18-83ee-82c2-94c9b16ded84",
+  "title": "CIN Requirements Plan (1)",
+  "created_at": 1798808591.594294,
+  "updated_at": 1798808596.734961,
+  "exported_at": "2027-01-01T13:17:11.447Z",
+  "message_count": 17,
+  "branch": "current",
+  "branch_count": 1,
+  "project_id": null,
+  "project_title": null,
+  "archived": false,
+  "shared": true,
+  "share_id": "6b37a40f-3d18-83ee-82c2-94c9b16ded84",
+  "workspace_id": "0662cd03-8cc4-4f02-b7e1-f61b294a4223",
+  "export_formats": {
+    "markdown": true,
+    "html": false,
+    "embedded_markdown": false,
+    "raw_json": false,
+    "thinking_summaries": false
+  },
+  "capability_snapshot": {
+    "bearer_token": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T13:16:38.862Z"
+    },
+    "workspace_discovery": {
+      "status": "available",
+      "detail": "2 workspace/account ID(s) detected",
+      "checked_at": "2027-01-01T13:16:38.863Z"
+    },
+    "conversation_list": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T13:14:31.678Z"
+    },
+    "archived_list": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T13:14:29.806Z"
+    },
+    "projects_list": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T13:14:30.329Z"
+    },
+    "shared_list": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T13:14:30.979Z"
+    },
+    "workspace_alias": {
+      "status": "detected",
+      "detail": "Account 2 is an alias of an already scanned workspace; skipped.",
+      "checked_at": "2027-01-01T13:14:31.679Z"
+    },
+    "file_asset_download": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T13:17:03.758Z"
+    },
+    "sandbox_download": {
+      "status": "unavailable",
+      "detail": "HTTP 404",
+      "checked_at": "2027-01-01T13:17:11.426Z"
+    }
+  }
+}

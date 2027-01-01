@@ -1,0 +1,168 @@
+{
+  "schema_version": 4,
+  "exported_at": "2027-01-01T13:17:40.031Z",
+  "embedded_markdown": false,
+  "conversation_count": 3,
+  "failures": 0,
+  "image_failures": 1,
+  "file_failures": 9,
+  "workspace_ids": [
+    "0662cd03-8cc4-4f02-b7e1-f61b294a4223"
+  ],
+  "part": 1,
+  "incremental_since": null,
+  "capabilities": {
+    "bearer_token": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T13:16:38.862Z"
+    },
+    "workspace_discovery": {
+      "status": "available",
+      "detail": "2 workspace/account ID(s) detected",
+      "checked_at": "2027-01-01T13:16:38.863Z"
+    },
+    "conversation_list": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T13:14:31.678Z"
+    },
+    "archived_list": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T13:14:29.806Z"
+    },
+    "projects_list": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T13:14:30.329Z"
+    },
+    "shared_list": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T13:14:30.979Z"
+    },
+    "workspace_alias": {
+      "status": "detected",
+      "detail": "Account 2 is an alias of an already scanned workspace; skipped.",
+      "checked_at": "2027-01-01T13:14:31.679Z"
+    },
+    "file_asset_download": {
+      "status": "available",
+      "detail": "",
+      "checked_at": "2027-01-01T13:17:03.758Z"
+    },
+    "sandbox_download": {
+      "status": "unavailable",
+      "detail": "HTTP 404",
+      "checked_at": "2027-01-01T13:17:39.670Z"
+    }
+  },
+  "files": [
+    {
+      "path": "shared/2027-01-01_cin-checker-demo/2027-01-01_cin-checker-demo.md",
+      "size": 20460,
+      "mime_type": null,
+      "sha256": "fdd313a40dd60217e104b9f74c2b46fba499666134c3d6e17ec8f98b68ba8a29"
+    },
+    {
+      "path": "shared/2027-01-01_cin-checker-demo/files/001-cin-checker-render-ready(1).zip",
+      "size": 27551,
+      "mime_type": "application/zip",
+      "sha256": "87d091610e227421d4af1a890d872489e75722eb43f98af804ea5355ff7ec500",
+      "download": {
+        "source": "asset",
+        "http_status": 200,
+        "content_type": "application/zip",
+        "content_length": null,
+        "received_bytes": 27551,
+        "attempts": 1
+      },
+      "integrity": {
+        "signature_valid": true,
+        "size_match": null,
+        "expected_bytes": null
+      }
+    },
+    {
+      "path": "shared/2027-01-01_cin-checker-demo/metadata.json",
+      "size": 1803,
+      "mime_type": null,
+      "sha256": "f2984c7330551a8f340a44c42cce5c257854c5d4192aad997729c03a2ec3bc01"
+    },
+    {
+      "path": "shared/2026-12-31_cin-requirements-plan-1/2026-12-31_cin-requirements-plan-1.md",
+      "size": 45011,
+      "mime_type": null,
+      "sha256": "b1f98b2754d2698d971bd60e59e79f513c145f21203af39c68306205fd899bc7"
+    },
+    {
+      "path": "shared/2026-12-31_cin-requirements-plan-1/images/img-002.webp",
+      "size": 57358,
+      "mime_type": "image/webp",
+      "sha256": "c5275461306145c5cb6f4e31108680d6c066f23fda04a791e51d0dda612eda65",
+      "download": {
+        "source": "asset",
+        "http_status": 200,
+        "content_type": "image/webp",
+        "content_length": null,
+        "received_bytes": 57358,
+        "attempts": 1
+      },
+      "integrity": {
+        "signature_valid": true,
+        "size_match": null,
+        "expected_bytes": null
+      }
+    },
+    {
+      "path": "shared/2026-12-31_cin-requirements-plan-1/files/001-cin-checker-recent-catalogue-update(1).zip",
+      "size": 23996,
+      "mime_type": "application/zip",
+      "sha256": "444a5f75518e715bee5ccd0359c7ec885f1a8916d71a5a9c4888fb93fb7ad2b0",
+      "download": {
+        "source": "asset",
+        "http_status": 200,
+        "content_type": "application/zip",
+        "content_length": null,
+        "received_bytes": 23996,
+        "attempts": 1
+      },
+      "integrity": {
+        "signature_valid": true,
+        "size_match": null,
+        "expected_bytes": null
+      }
+    },
+    {
+      "path": "shared/2026-12-31_cin-requirements-plan-1/metadata.json",
+      "size": 1950,
+      "mime_type": null,
+      "sha256": "81047cf6b633b60b13b96cae34ed326399a8a44c9925ac09d82c93593965347d"
+    },
+    {
+      "path": "shared/2026-12-30_cin-requirements-plan/2026-12-30_cin-requirements-plan.md",
+      "size": 101645,
+      "mime_type": null,
+      "sha256": "fd88e4cec90f15262a6d3e0c939d224091e7d4cd7e554d3f3a0477889935c753"
+    },
+    {
+      "path": "shared/2026-12-30_cin-requirements-plan/metadata.json",
+      "size": 1942,
+      "mime_type": null,
+      "sha256": "895af2114831605fe01d602ea71a39fb5d9556e894b592470c60a3114a543026"
+    },
+    {
+      "path": "_diagnostic.log",
+      "size": 63616,
+      "mime_type": null,
+      "sha256": "bec784c58d766a668f2ef386340c238b4dadc5e809b4036abca4ce8981c80a41"
+    },
+    {
+      "path": "_capabilities.json",
+      "size": 1170,
+      "mime_type": null,
+      "sha256": "2f4604e7e3c7fda1455d577aea4cfb769805fb4fe1dc21fc93ce1333b9d65785"
+    }
+  ]
+}
